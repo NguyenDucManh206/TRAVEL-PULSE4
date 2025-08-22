@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Travel Pulse - Sign Up</title>
+  <link rel="stylesheet" href="signup.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Bên trái -->
+    <div class="left">
+      <div class="logo">Travel Pulse</div>
+    </div>
+
+    <!-- Bên phải -->
+    <div class="right">
+      <div class="form-box">
+        <h1>Hi, Get Started Now 👋</h1>
+        <p>Enter details to create your Travel Pulse account</p>
+
+        <div class="google-btn">
+          <img src="https://www.svgrepo.com/show/355037/google.svg" alt="Google">
+          Continue with Google
+        </div>
+
+        <div class="divider"><span>or</span></div>
+
+        <!-- Form -->
+        <form action="destination.html" method="get">
+          <div class="input-group">
+            <input type="text" placeholder="Full Name" required>
+          </div>
+          <div class="input-group">
+            <input type="email" placeholder="Email Address" required>
+          </div>
+          <div class="input-group">
+            <input type="password" id="password" placeholder="Password" required>
+            <span class="toggle-password" onclick="togglePassword('password')">👁</span>
+          </div>
+          <div class="input-group">
+            <input type="password" id="confirm-password" placeholder="Confirm Password" required>
+            <span class="toggle-password" onclick="togglePassword('confirm-password')">👁</span>
+          </div>
+          <button type="submit" class="signup-btn">Sign Up</button>
+        </form>
+
+        <div class="terms">
+          By signing up, you agree to our<br>
+          <a href="#">Terms of Service</a> and <a href="#">Privacy Policy</a>
+        </div>
+
+        <div class="signin-link">
+          Already have an account? <a href="#">Sign in</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
